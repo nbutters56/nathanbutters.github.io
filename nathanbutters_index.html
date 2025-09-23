@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nathan Butters — Data Science & Sports Analytics</title>
+  <meta name="description" content="Nathan Butters — Data Science student at UW-Madison. Projects in sports analytics, Python, R, and data viz." />
+  <style>
+    :root{--bg:#f7f8fb;--card:#ffffff;--accent:#0f62fe;--muted:#586174;--radius:14px;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#ffffff);color:#0b1224;line-height:1.45}
+    .container{max-width:920px;margin:40px auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .avatar{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#6f91ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:22px}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+
+    nav a{margin-left:12px;text-decoration:none;color:var(--muted);font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 300px;gap:18px;margin-top:22px}
+    .card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:0 6px 18px rgba(11,18,36,0.06)}
+
+    .cta{display:flex;gap:10px;margin-top:12px}
+    .btn{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-ghost{background:transparent;border:1px solid #e6e9f2;color:var(--muted)}
+
+    .about-list{margin:12px 0 0;padding:0;list-style:none}
+    .about-list li{margin:6px 0;color:var(--muted)}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .skill{background:#eef3ff;padding:8px 10px;border-radius:999px;font-weight:600;font-size:13px}
+
+    .projects{margin-top:18px;display:grid;gap:12px}
+    .proj{display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:12px;border:1px solid #eef2ff}
+    .proj h3{margin:0}
+    .proj p{margin:0;color:var(--muted)}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Hover effects */
+    .btn:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+      transition: all 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    /* responsive */
+    @media(max-width:880px){.hero{grid-template-columns:1fr}nav{display:none}.container{margin:18px;padding:18px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">NB</div>
+        <div>
+          <h1>Nathan Butters</h1>
+          <p class="lead">Data Science student @ University of Wisconsin–Madison • Sports Analytics</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#resume" class="btn btn-ghost">Resume</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section>
+        <div class="card" id="about">
+          <h2>Hi — I’m Nathan.</h2>
+          <p style="color:var(--muted);margin-top:6px">I’m a Data Science major at UW–Madison (expected 2027) studying data analysis, probability, and applied modeling. I’m passionate about sports analytics and applying data-driven insights to help teams and organizations make better decisions.</p>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+
+          <div style="margin-top:12px">
+            <strong>Quick facts</strong>
+            <ul class="about-list">
+              <li>UW–Madison, B.S. Data Science • Minor: Sports Communication</li>
+              <li>Cumulative GPA: 3.35</li>
+              <li>Leadership experience: Senior Day Camp Counselor (YMCA)</li>
+            </ul>
+          </div>
+
+          <div style="margin-top:12px">
+            <strong>Skills</strong>
+            <div class="skills">
+              <div class="skill">Python (pandas, matplotlib)</div>
+              <div class="skill">R</div>
+              <div class="skill">Git</div>
+              <div class="skill">Excel (certified)</div>
+              <div class="skill">Data Visualization</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px" class="card">
+          <h3 id="resume">Resume</h3>
+          <p style="color:var(--muted);margin-top:6px">Download a copy of my resume below.</p>
+          <div style="margin-top:10px">
+            <a class="btn btn-primary" href="https://docs.google.com/document/d/1AU-zKRLvXtmC9kMtEEsKOH2_M46s33cSe-KRxfZ_xBs/edit?usp=sharing" target="_blank" rel="noopener noreferrer">View Resume (Google Docs)</a>
+          </div>
+        </div>
+      </section>
+
+      <aside id="contact">
+        <div class="card">
+          <h3 style="margin-top:0">Contact</h3>
+          <p style="margin:6px 0;color:var(--muted)">
+            Nathan Butters<br>
+            <a href="mailto:nbutters@wisc.edu">nbutters@wisc.edu</a><br>
+            262-707-0304
+          </p>
+
+          <div style="margin-top:10px">
+            <a class="btn btn-primary" href="mailto:nbutters@wisc.edu">Email me</a>
+          </div>
+
+          <div style="margin-top:12px;color:var(--muted);font-size:13px">
+            Location: Madison, WI
+          </div>
+        </div>
+
+        <div style="margin-top:12px" class="card">
+          <h4 style="margin-top:0">Education</h4>
+          <p style="margin:6px 0;color:var(--muted)">
+            University of Wisconsin–Madison — B.S. Data Science (Expected May 2027)<br>
+            Relevant coursework: Data Analysis, Probability, Statistics, Linear Algebra, Calculus, Programming
+          </p>
+        </div>
+      </aside>
+
+      <section style="grid-column:1/-1;margin-top:18px">
+        <div class="card" id="projects">
+          <h2 style="margin-top:0">Projects</h2>
+          <div class="projects">
+            <div class="proj">
+              <h3>NBA Analysis — Does Minutes Played Affect Field Goal Percentage?</h3>
+              <p>This project analyzes the relationship between NBA players' minutes played and their field goal percentage (FG%) during the 2022–2023 season. Using linear regression and visualizations like scatter plots and boxplots, we explore how playing time correlates with shooting efficiency.</p>
+              <div style="display:flex;gap:10px;margin-top:8px">
+                <a class="btn btn-primary" href="https://nbutters56.github.io/nathanbutters.github.io/NBAproject.html" target="_blank" rel="noopener noreferrer">View Report</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>© 2025 Nathan Butters &nbsp;•&nbsp; <a href="mailto:nbutters@wisc.edu">nbutters@wisc.edu</a></p>
+    </footer>
+  </div>
+
+  <script>
+    // Small helper: smooth scrolling for same-page links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        const href = this.getAttribute('href');
+        if(href.length>1){
+          e.preventDefault();
+          const el = document.querySelector(href);
+          if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      });
+    });
+  </script>
+</body>
+</html>
